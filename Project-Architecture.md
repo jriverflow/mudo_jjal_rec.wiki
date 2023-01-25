@@ -1,1 +1,4 @@
-![프로젝트 아키텍쳐](https://www.notion.so/b01d747669664efe92f4d8db7fdf1f19#4349ba92fe80420ba1108396833937bc)
+# Project Architecture 
+![KakaoTalk_Image_2023-01-25-16-29-27](https://user-images.githubusercontent.com/76688164/214505353-fcead4ae-218a-43ce-bcf2-5d4a06f5e7c2.png)
+
+To be modified as the project is concretized
