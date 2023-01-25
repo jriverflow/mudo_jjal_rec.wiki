@@ -1,1 +1,1 @@
-![프로젝트 아키텍쳐](https://www.notion.so/932c0f4f626c44069e99eb6713591a72#ea29484b6e38484b990d9529af36f1f1)
+![프로젝트 아키텍쳐](https://www.notion.so/b01d747669664efe92f4d8db7fdf1f19#4349ba92fe80420ba1108396833937bc)
