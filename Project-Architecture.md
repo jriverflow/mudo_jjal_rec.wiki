@@ -3,19 +3,17 @@
 
 ## ML/AI Model
 - Pytorch
-- Mlflow
+- FastAPI
+- Celery
 
 ## Backend
-- NodeJS(Express)
+- NestJS(Node/Express)
+- TypeORM
 - MySQL
 
 ## Frontend
 - VueJS
-
-## Container
-- Docker
+- GitLab
 
 ## Cloud
 - AWS EC2
-
-To be modified as the project is concretized
