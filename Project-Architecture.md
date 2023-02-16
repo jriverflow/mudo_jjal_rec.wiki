@@ -1,5 +1,6 @@
 # Project Architecture 
-![KakaoTalk_Image_2023-01-25-16-29-27](https://user-images.githubusercontent.com/76688164/214505353-fcead4ae-218a-43ce-bcf2-5d4a06f5e7c2.png)
+<img width="1054" alt="스크린샷 2023-02-16 오후 5 03 08" src="https://user-images.githubusercontent.com/76688164/219304122-a59ca8aa-3468-4b7d-92e9-85bf8e0ab552.png">
+
 
 ## ML/AI Model
 - Pytorch
