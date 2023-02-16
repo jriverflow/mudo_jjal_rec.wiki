@@ -19,6 +19,7 @@
 ## Frontend
 - VueJS
 - GitLab
+<img width="1054" alt="스크린샷 2023-02-16 오후 5 02 06" src="https://user-images.githubusercontent.com/76688164/219303905-9e3e1bbe-114a-40f8-ad3b-540064599579.png">
 
 ## Cloud
 - AWS EC2
