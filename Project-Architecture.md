@@ -9,7 +9,7 @@
 ### ML API Request/Response Logic
 <img width="1054" alt="스크린샷 2023-02-16 오후 4 59 22" src="https://user-images.githubusercontent.com/76688164/219303570-9f49eff2-a4fe-4e99-b762-4947e6bd0a02.png">
 
-## ML Model Structure
+## Service Structure
 <img width="1054" alt="스크린샷 2023-02-16 오후 5 04 49" src="https://user-images.githubusercontent.com/76688164/219304623-65fcc3b9-d3ac-4762-9eab-60f0fb199aa1.png">
 <img width="1054" alt="스크린샷 2023-02-16 오후 5 04 56" src="https://user-images.githubusercontent.com/76688164/219304658-be8ff88c-b3f2-48cc-ab7f-dd88ca8cc4ba.png">
 <img width="1054" alt="스크린샷 2023-02-16 오후 5 05 02" src="https://user-images.githubusercontent.com/76688164/219304668-9b4506fb-2fe7-4573-8ce2-20ab3143cec7.png">
