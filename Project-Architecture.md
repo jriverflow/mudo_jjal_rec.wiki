@@ -5,11 +5,16 @@
 - Pytorch
 - FastAPI
 - Celery
+### ML Request/Response Logic
+<img width="1054" alt="스크린샷 2023-02-16 오후 4 59 22" src="https://user-images.githubusercontent.com/76688164/219303570-9f49eff2-a4fe-4e99-b762-4947e6bd0a02.png">
+
 
 ## Backend
 - NestJS(Node/Express)
 - TypeORM
 - MySQL
+### Backend Request/Response Logic
+<img width="1054" alt="스크린샷 2023-02-16 오후 4 59 31" src="https://user-images.githubusercontent.com/76688164/219303616-af933bf3-ec25-4333-8a4a-f5ba7b836752.png">
 
 ## Frontend
 - VueJS
